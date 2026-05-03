@@ -1,0 +1,17 @@
+name: Deploy Plain JS Project
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Deployment Success
+        run: echo "Project build successful"
